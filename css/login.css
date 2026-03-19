@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', serif; /*trocar de fonte*/
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    background: url(../img/fundoLogin.jpg) no-repeat center center/cover;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 520px;
+   
+    border-top: 29px solid #f8be00;
+    border-radius: 20px 20px 0 0;
+    background-color: rgba(43,23,25,0.6);
+    backdrop-filter: blur(4px) saturate(130%);
+    border-radius: 20px 20px 0 0;
+    padding: 60px 20px 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+.logo-circle {
+    width: 80px;
+    height: 80px;
+    margin: -115px auto 20px;
+    display: flex;
+    justify-content: start;
+}
+
+.logo-circle img {
+    width: 110%;
+}
+
+h1 {
+    color: #f8be00;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #a5d6a7;
+    margin-bottom: 30px;
+}
+
+.form-body {
+    border: 2px solid #f8be00;
+    background-color: #2b1719;
+    border-radius: 25px;
+    padding: 30px 20px;
+    margin-bottom: 40px;
+}
+
+.input-group {
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding-left: 10px;
+    font-size: 1rem;
+}
+
+.btn-entrar {
+    width: 100%;
+    background-color: #f8be00;
+    color: #2b1719;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-entrar:hover {
+    background-color: #f8be00;
+}
+
+.form-footer-links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.form-footer-links a {
+    color: #f8be00;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.main-footer {
+    border-top: 15px solid #f8be00;
+    margin: 0 -20px -20px;
+    padding: 15px;
+    background: rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+}
+
+.main-footer a, .main-footer span {
+    color: white;
+    text-decoration: none;
+    font-size: 0.8rem;
+}
