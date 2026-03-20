@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/RegistrarDenuncia.css" />
+    <title>Registrar Denúncia</title>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="navBar">
+        <img src="../img/logoLogin.svg" alt="logo" />
+        <ul class="opcoes">
+          <li><a href="">Inicio</a></li>
+          <li><a href="">Denúncias</a></li>
+          <li><a href="">Noticias</a></li>
+          <li><a href="">Como funciona</a></li>
+        </ul>
+        <ul class="acesso">
+          <li id="denunciar"><a href="">Denunciar</a></li>
+          <li id="entrar"><a href="">Entrar</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="lateral-direito"></div>
+      <div class="lateral-esquerdo"></div>
+
+      <main class="conteudo">
+        <div class="titulo">
+          <h1>Registrar Denúncia Ambiental</h1>
+        </div>
+
+        <div class="atencao">
+          <p>
+            <strong>ATENÇÃO:</strong> Este sistema é destinado apenas para
+            denúncias relacionadas ao meio ambiente e são encaminhadas para
+            autoridades legais.
+          </p>
+        </div>
+
+        <hr />
+
+        <div class="mainContainer1">
+          <h2>1. Tipo de denúncia</h2>
+          <p>Qual problema você deseja denunciar</p>
+
+          <div class="btn-opcoes">
+            <input
+              type="radio"
+              id="poluicaoAgua"
+              name="tipo"
+              value="poluicao_agua"
+            />
+            <label for="poluicaoAgua">Poluição da água</label>
+
+            <input
+              type="radio"
+              id="poluicaoAr"
+              name="tipo"
+              value="poluicao_ar"
+            />
+            <label for="poluicaoAr">Poluição do ar</label>
+
+            <input type="radio" id="queimadas" name="tipo" value="queimadas" />
+            <label for="queimadas">Queimadas irregulares</label>
+
+            <input
+              type="radio"
+              id="mausTratos"
+              name="tipo"
+              value="maus_tratos"
+            />
+            <label for="mausTratos">Maus-tratos a animais</label>
+
+            <input
+              type="radio"
+              id="descarteLixo"
+              name="tipo"
+              value="descarte_lixo"
+            />
+            <label for="descarteLixo">Descarte irregular de lixo</label>
+
+            <input
+              type="radio"
+              id="ocupacao"
+              name="tipo"
+              value="ocupacao_irregular"
+            />
+            <label for="ocupacao">Ocupação irregular</label>
+
+            <input
+              type="text"
+              id="outros"
+              name="tipo"
+              placeholder="Outros, descreva aqui..."
+              class="campo-outros"
+            />
+          </div>
+        </div>
+
+        <div class="mainContainer2">
+          <h2>2. Local e descrição</h2>
+          <p>Onde ocorreu o problema</p>
+
+          <div class="btn-opcoes2">
+            <select id="estado">
+              <option value="">Estado</option>
+            </select>
+            <select id="cidade">
+              <option value="">Cidade</option>
+            </select>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/scriptDenuncia.js"></script>
+  </body>
+</html>
