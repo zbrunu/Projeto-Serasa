@@ -1,0 +1,738 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #02483E;
+    line-height: 1.6;
+}
+
+/* 1. HEADER E NAVEGAÇÃO */
+header {
+    background: #2B1719;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    position: relative;
+    z-index: 100;
+}
+
+header h2 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.desktop-nav {
+    display: flex;
+    gap: 40px;
+    margin: 0 auto;
+}
+
+.desktop-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.desktop-nav a:hover {
+    color: #F8BE00;
+}
+
+.denunciar-top {
+    background: #F8BE00;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+    margin-left: auto;
+    margin-right: 40px;
+}
+
+.denunciar-top:hover {
+    background: #02483E;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.btn-login {
+    background: #057C46;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+}
+
+/* 2. MENU MOBILE */
+.mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    cursor: pointer;
+    z-index: 101;
+}
+
+.mobile-menu-toggle span {
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.mobile-menu-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.mobile-menu-toggle.active span:nth-child(2) { opacity: 0; }
+.mobile-menu-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(7px, -6px); }
+
+.mobile-nav {
+    display: none;
+    flex-direction: column;
+    background: #2B1719;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 20px 0;
+    z-index: 99;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.mobile-nav.active { display: flex; }
+
+.mobile-nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    text-align: center;
+    display: block;
+}
+
+.mobile-nav .mobile-login {
+    background: #F8BE00;
+    color: #2B1719 !important;
+    margin: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* 3. HERO E INTRO */
+.hero {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.logo-overlay {
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+.logo-circle {
+    width: 332px;
+    height: 332px;
+}
+
+.intro {
+    background: #fff;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.intro h1 {
+    color: #02483E;
+    font-size: 64px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    color: #057C46;
+    font-size: 32px;
+    max-width: 1000px;
+}
+
+/* 4. BOTÕES GERAIS */
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 300px;
+}
+
+.btn {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    color: #fff;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.denuncie { background: #9BB61B; }
+.status { background: #02483E; }
+
+/* 5. SEÇÃO COMO ATUAMOS*/
+.como {
+    background: linear-gradient(to bottom, #fff, #F8BE00, #fff);
+    padding: 100px 20px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.card-como {
+    background: #F8BE00;
+    border-radius: 24px;
+    max-width: 762px;
+    margin: 0 auto;
+    padding: 60px 40px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-como h2 {
+    color: #2B1719;
+    font-size: 64px;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 3;
+}
+
+.card-como p {
+    font-size: 24px;
+    line-height: 1.7;
+    color: #2B1719;
+    position: relative;
+    z-index: 3;
+}
+
+.como-imagens { 
+    position: absolute; 
+    top: 50%;
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    display: flex; 
+    justify-content: space-between; 
+    width: 100vw; 
+    max-width: none; 
+    padding: 0 20px;
+    pointer-events: none; 
+    z-index: 1;
+}
+
+.como-imagens img:not(.galho-esquerda):not(.galho-direita) {
+    width: 270px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    pointer-events: auto; 
+}
+.imagem-esquerda, .imagem-direita {
+    position: absolute;
+    height: auto;
+}
+
+.imagem-esquerda {
+    left: 0;
+    top: -90px;
+}
+
+.imagem-direita {
+    right: 0;
+    top: -90px;
+}
+
+.galho-esquerda, .galho-direita { 
+    position: absolute; 
+    width: 300px; 
+    height: auto; 
+} 
+    
+.galho-esquerda { 
+    top: -380px; 
+    left: 0; 
+} 
+
+.galho-direita { 
+    top: 180px; 
+    right: 0; 
+}
+
+/* 6. MISSÃO E DENÚNCIAS */
+.missao {
+    background-color: #daf79c;
+}
+
+.missao h2 {
+    color: #057C46;
+    font-size: 64px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.missao p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 32px;
+    color: #02483E;
+    text-align: center;
+}
+
+.denuncias {
+    padding: 60px 20px;
+    background: linear-gradient(#fff, #7EA67E, #fff);
+}
+
+.denuncias h2 {
+    color: #2B1719;
+    font-size: 64px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.card {
+    display: flex;
+    background: #fff;
+    border-radius: 12px;
+    width: 344px;
+    height: 230px;
+    overflow: hidden;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border: 2px solid #9BB61B;
+}
+
+.card img {
+    width: 45%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+    width: 55%;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card h3 {
+    color: #02483E;
+    margin-bottom: 5px;
+    font-size: 2rem;
+}
+
+.card p {
+    color: #000000;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.card button {
+    background: #057C46; 
+    border: none;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    align-self: flex-start; 
+}
+
+/* 7. ESTATÍSTICAS */
+.stats {
+    background: #fff;
+    border-radius: 16px;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.stats p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #057C46;
+}
+
+.btn-ver-todas {
+    display: block;
+    margin: 0 auto 50px;
+    background: #057C46;
+    color: #fff;
+    border: none;
+    padding: 14px 50px;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+/* 8. FORMULÁRIO DE EMAIL E CHAMADA */
+.chamada {
+    background: #fff;
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    margin-bottom: -100px;
+}
+
+.chamada h2 { 
+    font-size: 38px; 
+    color: #2B1719; 
+    margin-bottom: 20px; 
+}
+
+.form-email {
+    max-width: 539px;
+    margin: 0 auto;
+    position: relative;
+    top: 110px;
+    z-index: 3;
+}
+
+.form-email input[type="email"] {
+    width: 100%;
+    padding: 20px 160px 20px 25px;
+    font-size: 16px;
+    border-radius: 20px;
+    background: #0f7a3b;
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    border: 2px solid #9BB61B;
+}
+.form-email input[type="email"]::placeholder {
+    color: #9BB61B;
+    opacity: 1;
+}
+.btn-alerta {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #9BB61B;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* 9. FOOTER */
+footer {
+    background: #2B1719;
+    color: #fff;
+    padding: 140px 40px 40px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.container h3 {
+    font-size: 32px;
+}
+
+.saiba-mais {
+    color: #fff;
+    display: flex;
+    padding: 40px 0;
+}
+.grid { 
+    display: flex; 
+    gap: 80px; 
+}
+.grid a { color: #fff; 
+    text-decoration: none; 
+    display: block; 
+    margin: 6px 0; 
+    font-size: 14px; 
+}
+
+.grid a:hover { 
+    color: #F8BE00; 
+}
+
+.politicas { 
+    display: flex; 
+    justify-content: flex-end; 
+    margin-top: 50px; 
+}
+.politicas a { 
+    color: #fff; 
+    text-decoration: none; 
+    margin: 0 8px; 
+    opacity: 0.6; 
+}
+
+.linha-final {
+     background: #F8BE00; 
+     height: 46px;
+}
+
+/* 10. MEDIA QUERIES (RESPONSIVIDADE) */
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .intro {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .intro h1 {
+        font-size: 42px;
+    }
+
+    .intro p {
+        font-size: 22px;
+    }
+
+    .botoes {
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .logo-circle {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    /* HEADER */
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+    }
+
+    .denunciar-top {
+        display: none;
+    }
+
+    .btn-login {
+        display: none;
+    }
+
+    /* HERO */
+    .hero {
+        height: 300px;
+    }
+
+    .logo-circle {
+        width: 160px;
+        height: 160px;
+    }
+
+    /* INTRO */
+    .intro {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .intro h1 {
+        font-size: 32px;
+    }
+
+    .intro p {
+        font-size: 18px;
+    }
+
+    /* BOTÕES */
+    .botoes {
+        width: 100%;
+        align-items: center;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* COMO ATUAMOS */
+    .como {
+        padding: 60px 20px;
+    }
+
+    .card-como {
+        padding: 30px 20px;
+    }
+
+    .card-como h2 {
+        font-size: 32px;
+    }
+
+    .card-como p {
+        font-size: 16px;
+    }
+
+    .como-imagens {
+        position: static;
+        transform: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .imagem-esquerda,
+    .imagem-direita {
+        position: static;
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .galho-esquerda,
+    .galho-direita {
+        display: none;
+    }
+
+    /* MISSÃO */
+    .missao h2 {
+        font-size: 32px;
+    }
+
+    .missao p {
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+    /* CARDS */
+    .card {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        background: #000;
+    }
+
+    .card-body {
+        width: 100%;
+    }
+
+    /* STATS */
+    .stats {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    /* FORM */
+    .form-email {
+        position: static;
+        margin-top: 30px;
+    }
+
+    .form-email input {
+        padding: 15px;
+    }
+
+    .btn-alerta {
+        position: static;
+        transform: none;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    /* FOOTER */
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+     .saiba-mais {
+        display: block;
+        margin-top: 20px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .politicas {
+        justify-content: center;
+    }
+}
