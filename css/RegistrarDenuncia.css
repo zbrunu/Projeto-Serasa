@@ -9,6 +9,11 @@ html {
   font-size: 16px;
 }
 
+body {
+  background: #fffaf3;
+  line-height: 1.6;
+}
+
 .container {
   position: relative;
   min-height: 100vh;
@@ -68,7 +73,7 @@ html {
   text-decoration: none;
   color: #fff;
   font-size: 1rem;
-  transition: opacity 0.2s;
+  transition: 0.2s;
 }
 
 .opcoes a:hover,
@@ -77,7 +82,7 @@ html {
 }
 
 #denunciar {
-  border: solid 1px #f8bf00;
+  border: 1px solid #f8bf00;
   padding: 0.5rem;
   border-radius: 20px;
   background: #f8bf00;
@@ -85,7 +90,7 @@ html {
 }
 
 #entrar {
-  border: solid 1px #84c285;
+  border: 1px solid #84c285;
   padding: 0.5rem;
   border-radius: 20px;
   background: #9bb61b;
@@ -134,6 +139,7 @@ hr {
   flex-direction: column;
   gap: 2rem;
   margin-top: 100px;
+  margin-bottom: 100px;
 }
 
 .btn-opcoes {
@@ -150,6 +156,8 @@ hr {
   cursor: pointer;
   text-align: center;
   transition: 0.2s;
+  color: white;
+  font-weight: bold;
 }
 
 .btn-opcoes input[type="radio"] {
@@ -167,7 +175,6 @@ hr {
   border-radius: 10px;
   border: 1px solid #ccc;
   font-size: 1rem;
-  text-align: left;
 }
 
 .mainContainer2 {
@@ -177,7 +184,7 @@ hr {
   flex-direction: column;
   gap: 2rem;
   margin-top: 100px;
-  border: solid;
+  margin-bottom: 100px;
 }
 
 .btn-opcoes2 {
@@ -186,28 +193,103 @@ hr {
   gap: 1rem;
 }
 
-#estado,
-#cidade {
+.select-custom {
+  position: relative;
   grid-column: span 2;
-}
-
-#endereco, #descricao{
-  grid-column: span 4;
-}
-
-.btn-opcoes2 select, #endereco, #descricao{
-  display: block;
-  padding: 1rem;
-  border: 1px solid #84c285;
-  border-radius: 10px;
-  background: #84c2855b;
   cursor: pointer;
-  transition: 0.2s;
+}
+
+.select-display {
+  padding: 1rem;
+  border-radius: 10px;
+  background: #84c285;
+  color: #fffdfd;
   font-weight: bold;
 }
 
-#descricao{
-  height: 200px;
-  justify-content: start;
-  align-items: start;
+.select-list {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  width: 100%;
+  max-height: 220px;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  display: none;
+  z-index: 10;
+}
+
+.select-custom.ativo .select-list {
+  display: block;
+}
+
+.select-item {
+  padding: 10px;
+  cursor: pointer;
+  color: #2b1719;
+}
+
+.select-item:hover {
+  background: #f3f3f3;
+}
+
+#endereco,
+#descricao {
+  grid-column: span 4;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+#descricao {
+  min-height: 150px;
+  resize: none;
+}
+
+.upload-area {
+  grid-column: span 4;
+  border: 2px dashed #cfcfcf;
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  background: #f9f9f9;
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upload-area:hover {
+  border-color: #4caf50;
+  background: #f3fdf5;
+}
+
+.upload-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.upload-area h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.upload-area p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.upload-area span {
+  color: #4caf50;
+  font-weight: 500;
+}
+
+.upload-area input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
 }

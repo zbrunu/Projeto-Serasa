@@ -11,7 +11,7 @@
       <div class="navBar">
         <img src="../img/logoLogin.svg" alt="logo" />
         <ul class="opcoes">
-          <li><a href="">Inicio</a></li>
+          <li><a href="../index.html">Inicio</a></li>
           <li><a href="">Denúncias</a></li>
           <li><a href="">Noticias</a></li>
           <li><a href="">Como funciona</a></li>
@@ -99,22 +99,40 @@
             />
           </div>
         </div>
-
+<hr />
         <div class="mainContainer2">
           <h2>2. Local e descrição</h2>
           <p>Onde ocorreu o problema</p>
 
           <div class="btn-opcoes2">
-            <select id="estado">
-              <option value="">Estado</option>
-            </select>
-            <select id="cidade">
-              <option value="">Cidade</option>
-            </select>
-            <input type="text" id="endereco" name="tipo" placeholder="Endereço completo">
-            <input type="text" id="descricao" name="tipo" placeholder="Descreva o que está acontecendo.">
+            <div class="select-custom" id="select-estado">
+              <div class="select-display">Estado</div>
+              <div class="select-list"></div>
+            </div>
+
+            <div class="select-custom" id="select-cidade">
+              <div class="select-display">Cidade</div>
+              <div class="select-list"></div>
+            </div>
+
+            <input type="text" id="endereco" placeholder="Endereço completo" />
+
+            <textarea
+              id="descricao"
+              placeholder="Descreva o que está acontecendo."
+            ></textarea>
+
+            <div class="upload-area">
+              <div class="upload-icon">📷</div>
+              <h3>Envie fotos ou vídeos</h3>
+              <p>Arquivos ajudam na análise da denúncia</p>
+              <span>Arraste e solte ou clique para enviar →</span>
+              <input type="file" multiple />
+            </div>
           </div>
         </div>
+        <hr />
+        
       </main>
     </div>
 

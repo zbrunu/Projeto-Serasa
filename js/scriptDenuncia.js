@@ -1,32 +1,67 @@
-const estadoSelect = document.getElementById("estado");
-const cidadeSelect = document.getElementById("cidade");
+const estadoBox = document.querySelector("#select-estado");
+const cidadeBox = document.querySelector("#select-cidade");
+
+const estadoDisplay = estadoBox.querySelector(".select-display");
+const cidadeDisplay = cidadeBox.querySelector(".select-display");
+
+const estadoList = estadoBox.querySelector(".select-list");
+const cidadeList = cidadeBox.querySelector(".select-list");
+
+let estadoSelecionado = null;
+
+estadoDisplay.addEventListener("click", () => {
+  estadoBox.classList.toggle("ativo");
+  cidadeBox.classList.remove("ativo");
+});
+
+cidadeDisplay.addEventListener("click", () => {
+  cidadeBox.classList.toggle("ativo");
+  estadoBox.classList.remove("ativo");
+});
+
+document.addEventListener("click", (e) => {
+  if (!estadoBox.contains(e.target)) estadoBox.classList.remove("ativo");
+  if (!cidadeBox.contains(e.target)) cidadeBox.classList.remove("ativo");
+});
 
 fetch("https://servicodados.ibge.gov.br/api/v1/localidades/estados")
   .then(res => res.json())
   .then(data => {
-    data.sort((a,b) => a.nome.localeCompare(b.nome));
+    data.sort((a, b) => a.nome.localeCompare(b.nome));
     data.forEach(estado => {
-      const option = document.createElement("option");
-      option.value = estado.id;
-      option.textContent = estado.nome;
-      estadoSelect.appendChild(option);
+      const item = document.createElement("div");
+      item.classList.add("select-item");
+      item.textContent = estado.nome;
+
+      item.addEventListener("click", () => {
+        estadoDisplay.textContent = estado.nome;
+        estadoSelecionado = estado.id;
+        estadoBox.classList.remove("ativo");
+        carregarCidades(estado.id);
+      });
+
+      estadoList.appendChild(item);
     });
   });
 
-estadoSelect.addEventListener("change", () => {
-  const estadoId = estadoSelect.value;
-  cidadeSelect.innerHTML = '<option value="">--Selecione uma cidade--</option>';
+function carregarCidades(id) {
+  cidadeList.innerHTML = "";
+  cidadeDisplay.textContent = "Cidade";
 
-  if (!estadoId) return;
-
-  fetch(`https://servicodados.ibge.gov.br/api/v1/localidades/estados/${estadoId}/municipios`)
+  fetch(`https://servicodados.ibge.gov.br/api/v1/localidades/estados/${id}/municipios`)
     .then(res => res.json())
     .then(cidades => {
       cidades.forEach(cidade => {
-        const option = document.createElement("option");
-        option.value = cidade.id;
-        option.textContent = cidade.nome;
-        cidadeSelect.appendChild(option);
+        const item = document.createElement("div");
+        item.classList.add("select-item");
+        item.textContent = cidade.nome;
+
+        item.addEventListener("click", () => {
+          cidadeDisplay.textContent = cidade.nome;
+          cidadeBox.classList.remove("ativo");
+        });
+
+        cidadeList.appendChild(item);
       });
     });
-});
+}
