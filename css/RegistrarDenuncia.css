@@ -85,7 +85,7 @@ html {
 }
 
 #entrar {
-  border: solid 1px #9bb61b;
+  border: solid 1px #84c285;
   padding: 0.5rem;
   border-radius: 20px;
   background: #9bb61b;
@@ -113,7 +113,7 @@ html {
 
 .atencao p {
   font-size: 1.5rem;
-  background: #9bb61b;
+  background: #84c285;
   border-radius: 20px;
   padding: 2rem;
   max-width: 800px;
@@ -123,7 +123,7 @@ html {
 hr {
   border: none;
   height: 1px;
-  background: linear-gradient(to right, transparent, #2B1719, transparent);
+  background: linear-gradient(to right, transparent, #2b1719, transparent);
   margin: 2rem 0;
 }
 
@@ -136,17 +136,17 @@ hr {
   margin-top: 100px;
 }
 
-.btn-opcoes{
+.btn-opcoes {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
 }
 
-.btn-opcoes label{
+.btn-opcoes label {
   display: block;
   padding: 1rem;
   border-radius: 10px;
-  background: #9bb61b;
+  background: #84c285;
   cursor: pointer;
   text-align: center;
   transition: 0.2s;
@@ -157,12 +157,12 @@ hr {
 }
 
 .btn-opcoes input[type="radio"]:checked + label {
-  background: #2B1719;
+  background: #2b1719;
   color: #fff;
 }
 
 .btn-opcoes .campo-outros {
-  grid-column: span 3;   /* ocupa as 3 colunas */
+  grid-column: span 3;
   padding: 0.8rem 1rem;
   border-radius: 10px;
   border: 1px solid #ccc;
@@ -180,19 +180,34 @@ hr {
   border: solid;
 }
 
-.btn-opcoes2{
+.btn-opcoes2 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1rem;
 }
 
-.btn-opcoes2 select{
-  display: block;
-  padding: 1rem;
-  border-radius: 10px;
-  background: #f8bf00;
-  cursor: pointer;
-  text-align: center;
-  transition: 0.2s;
+#estado,
+#cidade {
+  grid-column: span 2;
 }
 
+#endereco, #descricao{
+  grid-column: span 4;
+}
+
+.btn-opcoes2 select, #endereco, #descricao{
+  display: block;
+  padding: 1rem;
+  border: 1px solid #84c285;
+  border-radius: 10px;
+  background: #84c2855b;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+#descricao{
+  height: 200px;
+  justify-content: start;
+  align-items: start;
+}
