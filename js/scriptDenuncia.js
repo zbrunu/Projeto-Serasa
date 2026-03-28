@@ -25,10 +25,10 @@ document.addEventListener("click", (e) => {
 });
 
 fetch("https://servicodados.ibge.gov.br/api/v1/localidades/estados")
-  .then(res => res.json())
-  .then(data => {
+  .then((res) => res.json())
+  .then((data) => {
     data.sort((a, b) => a.nome.localeCompare(b.nome));
-    data.forEach(estado => {
+    data.forEach((estado) => {
       const item = document.createElement("div");
       item.classList.add("select-item");
       item.textContent = estado.nome;
@@ -48,10 +48,12 @@ function carregarCidades(id) {
   cidadeList.innerHTML = "";
   cidadeDisplay.textContent = "Cidade";
 
-  fetch(`https://servicodados.ibge.gov.br/api/v1/localidades/estados/${id}/municipios`)
-    .then(res => res.json())
-    .then(cidades => {
-      cidades.forEach(cidade => {
+  fetch(
+    `https://servicodados.ibge.gov.br/api/v1/localidades/estados/${id}/municipios`,
+  )
+    .then((res) => res.json())
+    .then((cidades) => {
+      cidades.forEach((cidade) => {
         const item = document.createElement("div");
         item.classList.add("select-item");
         item.textContent = cidade.nome;
@@ -65,3 +67,29 @@ function carregarCidades(id) {
       });
     });
 }
+
+class MobileNavbar {
+  constructor() {
+    this.mobileMenu = document.querySelector(".mobile-menu");
+    this.menu = document.querySelector(".menu");
+    this.links = document.querySelectorAll(".menu li");
+
+    this.activeClass = "active";
+
+    this.handleClick = this.handleClick.bind(this);
+  }
+
+  handleClick() {
+    this.menu.classList.toggle(this.activeClass);
+    this.mobileMenu.classList.toggle(this.activeClass);
+  }
+
+  init() {
+    if (this.mobileMenu) {
+      this.mobileMenu.addEventListener("click", this.handleClick);
+    }
+  }
+}
+
+const mobileNavbar = new MobileNavbar();
+mobileNavbar.init();
