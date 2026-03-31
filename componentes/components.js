@@ -3,6 +3,8 @@ function loadComponent(id, file, callback) {
     .then(res => res.text())
     .then(data => {
       document.getElementById(id).innerHTML = data;
+
+      if (callback) callback()
     });
 }
 
@@ -13,10 +15,15 @@ function loadCSS(href) {
   document.head.appendChild(link);
 }
 
-loadCSS("../componentes/nav/nav.css");
 loadComponent("nav", "../componentes/nav/nav.html", () => {
+  loadCSS("../componentes/nav/nav.css");
+
   const script = document.createElement("script");
-  script.src = "../componentes/nav.js";
+  script.src = "../componentes/nav/nav.js";
+  script.onload = () => {
+    const mobileNavbar = new MobileNavbar();
+    mobileNavbar.init();
+  };
   document.body.appendChild(script);
 });
 
