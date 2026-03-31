@@ -7,8 +7,19 @@ function loadComponent(id, file, callback) {
     });
 }
 
-loadComponent("nav", "../componentes/nav.html", () => {
+function loadCSS(href) {
+  const link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = href;
+  document.head.appendChild(link);
+}
+
+loadCSS("../componentes/nav/nav.css");
+loadComponent("nav", "../componentes/nav/nav.html", () => {
   const script = document.createElement("script");
-  script.src = "../js/nav.js";
+  script.src = "../componentes/nav.js";
   document.body.appendChild(script);
 });
+
+loadCSS("../componentes/footer/footer.css");
+loadComponent("footer", "../componentes/footer/footer.html");
