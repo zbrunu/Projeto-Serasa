@@ -116,7 +116,6 @@ body {
   padding: 0.5rem;
   border-radius: 20px;
   background: #f8bf00;
-  font-weight: 600;
 }
 
 #entrar {
@@ -171,7 +170,6 @@ hr {
   margin: 2rem 0;
 }
 
-/* ===================== CONTAINERS ===================== */
 .mainContainer1,
 .mainContainer2,
 .mainContainer3 {
@@ -182,7 +180,6 @@ hr {
   gap: 2rem;
 }
 
-/* ===================== FORM 1 ===================== */
 .btn-opcoes {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -218,7 +215,6 @@ hr {
   border: 1px solid #ccc;
 }
 
-/* ===================== FORM 2 ===================== */
 .btn-opcoes2 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -297,7 +293,6 @@ hr {
   background: #f3fdf5;
 }
 
-/* ===================== FORM 3 ===================== */
 .btn-opcoes3 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -342,7 +337,6 @@ input[type="checkbox"]:checked::after {
   left: 2px;
 }
 
-/* ===================== RESPONSIVO ===================== */
 @media (max-width: 768px) {
 
   html,
@@ -351,24 +345,28 @@ input[type="checkbox"]:checked::after {
   }
 
   .menu {
-    position: absolute;
+    position: fixed;
     top: 80px;
-    right: 0;
-    width: 30vw;
-    height: calc(100vh - 300px);
-    border-radius: 0px 0px 0px 20px;
+    right: -100%;
+    width: 70vw;
+    max-width: 300px;
+    height: calc(100vh - 80px);
     background: #2b1719;
+    border-radius: 0 0 0 20px;
 
+    display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-around;
 
-    transform: translateX(100%);
-    transition: transform 0.3s ease;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+
+    transition: right 0.3s ease;
+    z-index: 999;
   }
 
   .menu.active {
-    transform: translateX(0);
+    right: 0;
   }
 
   .opcoes,
@@ -385,6 +383,7 @@ input[type="checkbox"]:checked::after {
 
   .mobile-menu {
     display: block;
+    z-index: 1000;
   }
 }
 
@@ -441,5 +440,4 @@ input[type="checkbox"]:checked::after {
   .lateral-esquerdo {
     display: none;
   }
-
 }
