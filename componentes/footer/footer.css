@@ -1,0 +1,81 @@
+.rodape {
+  background: #2b1719;
+  color: #fff;
+  padding-top: 60px;
+  position: relative;
+}
+
+.newsletter {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.newsletter p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #ffffff;
+  background: #0f7a3a;
+  border-radius: 20px;
+}
+
+.newsletter input {
+  width: 320px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: #4caf50;
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+}
+
+.newsletter input::placeholder {
+  color: #d4f5dc;
+}
+
+.rodape-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px 20px;
+}
+
+.rodape-esquerda {
+  max-width: 400px;
+}
+
+.rodape-esquerda p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.rodape-direita {
+  display: flex;
+  gap: 50px;
+}
+
+.coluna ul {
+  list-style: none;
+}
+
+.coluna ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.coluna ul li a:hover {
+  color: #fff;
+}
+
+.rodape-inferior {
+  text-align: right;
+  font-size: 12px;
+  color: #aaa;
+  padding: 10px 20px 20px;
+}
