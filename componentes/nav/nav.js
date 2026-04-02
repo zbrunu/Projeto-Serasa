@@ -43,6 +43,3 @@ class MobileNavbar {
     }
   }
 }
-
-const mobileNavbar = new MobileNavbar();
-mobileNavbar.init();
