@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/denunciaDetalhada.css" />
+    <title>Denúncias detalhadas</title>
+  </head>
+
+  <body>
+    <header>
+      <nav id="nav"></nav>
+    </header>
+
+    <main class="detalhe-container">
+      <div class="titulo">
+        <h1>Denuncia detalhada</h1>
+      </div>
+
+      <section class="carrossel" aria-label="Imagens da denúncia">
+        <button class="btn prev" aria-label="Imagem anterior">‹</button>
+
+        <div class="carrossel-imagens">
+          <figure>
+            <img
+              src="../img/fundoCadastro.png"
+              class="ativo"
+              alt="Imagem da denúncia"
+            />
+          </figure>
+          <figure>
+            <img src="../img/fundoLogin.jpg" alt="Imagem da denúncia" />
+          </figure>
+          <figure>
+            <img src="../img/logoLogin.svg" alt="Imagem da denúncia" />
+          </figure>
+        </div>
+
+        <button class="btn next" aria-label="Próxima imagem">›</button>
+      </section>
+
+      <section class="detalhe-header">
+        <header>
+          <h1>Incêndio <span class="status aberto">Aberta</span></h1>
+
+          <div class="info">
+            <p>📍 São Paulo - SP, Interlagos</p>
+            <p>📅 <time datetime="2026-03-16">16/03/2026</time></p>
+          </div>
+        </header>
+      </section>
+
+      <section class="descricao">
+        <header>
+          <h2>Descrição</h2>
+        </header>
+
+        <p>
+          Um incêndio de grandes proporções está consumindo uma área de
+          vegetação no bairro de Interlagos, em São Paulo. As chamas se espalham
+          rapidamente, ameaçando chegar em casas de moradores locais. A fumaça
+          já está muito densa e aumentando muito.
+        </p>
+      </section>
+
+      <section class="comentarios">
+        <header>
+          <h2>Comentários (2)</h2>
+        </header>
+
+        <div class="lista-comentarios">
+          <article class="comentario">
+            <header>
+              <strong>Bruno Oliveira</strong>
+              <time datetime="2026-03-18">18/03/2026</time>
+            </header>
+            <p>
+              É muito importante que as autoridades sejam informadas o quanto
+              antes, isso pode acabar se não demorar mais.
+            </p>
+          </article>
+
+          <article class="comentario">
+            <header>
+              <strong>Otávio Vinícius</strong>
+              <time datetime="2026-03-17">17/03/2026</time>
+            </header>
+            <p>Tem alguma informação sobre o que causou esse incêndio?</p>
+          </article>
+        </div>
+
+        <form class="comentario-input">
+          <label for="comentario" class="visually-hidden"
+            >Adicionar comentário</label
+          >
+          <input
+            type="text"
+            id="comentario"
+            name="comentario"
+            placeholder="Escreva um comentário..."
+          />
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer id="footer"></footer>
+
+    <script src="../js/denunciaDetalhada.js"></script>
+    <script src="../componentes/components.js"></script>
+  </body>
+</html>
