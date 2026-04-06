@@ -2,14 +2,14 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', serif; /*trocar de fonte*/
+    font-family: 'Segoe UI', serif;
 }
 
 body {
     height: 100vh;
     display: flex;
     justify-content: center;
-    align-items: end;
+    align-items: center;
     background: url(../img/fundoCadastro.png) no-repeat center center/cover;
 }
 
@@ -18,10 +18,9 @@ body {
     max-width: 520px;
    
     border-top: 29px solid #f8be00;
-    border-radius: 20px 20px 0 0;
+    border-radius: 20px;
     background-color: rgba(43,23,25,0.6);
     backdrop-filter: blur(4px) saturate(130%);
-    border-radius: 20px 20px 0 0;
     padding: 60px 20px 20px;
     text-align: center;
     position: relative;
