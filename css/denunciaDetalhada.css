@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  line-height: 1.5;
+}
+
+.titulo {
+  margin: 1rem 0 2rem;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.titulo h1 {
+  border-radius: 20px;
+  background: #84c285;
+  text-transform: uppercase;
+  padding: 1.2rem;
+  line-height: 1.2;
+  max-width: 100%;
+  word-break: break-word;
+  font-size: 1.2rem;
+}
+
+.detalhe-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: sans-serif;
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.carrossel {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+}
+
+.carrossel-imagens {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.carrossel-imagens img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  position: absolute;
+  inset: 0;
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 10px;
+}
+
+.carrossel-imagens img.ativo {
+  opacity: 1;
+}
+
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+.detalhe-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 10px;
+}
+
+.aberto {
+  background: #ffd54f;
+}
+
+.info p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.descricao {
+  width: 100%;
+  background: #f4c430;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.comentarios {
+  width: 100%;
+}
+
+.comentarios h2 {
+  margin-bottom: 20px;
+}
+
+.comentario {
+  background: #f5f5f5;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.comentario span {
+  font-size: 12px;
+  color: gray;
+  margin-left: 10px;
+}
+
+.comentario-input {
+  display: flex;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.comentario-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.comentario-input input:focus {
+  border-color: #4caf50;
+}
+
+.comentario-input button {
+  padding: 10px 15px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 1024px) {
+  .detalhe-container {
+    max-width: 95%;
+  }
+
+  .carrossel {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .detalhe-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .carrossel {
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (max-width: 480px) {
+  .detalhe-container {
+    padding: 15px;
+  }
+
+  .carrossel {
+    aspect-ratio: 1 / 1;
+  }
+
+  .btn {
+    padding: 8px;
+  }
+
+  .comentario-input {
+    flex-direction: column;
+  }
+
+  .comentario-input button {
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .carrossel {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (min-width: 1024px) {
+  .carrossel {
+    max-width: 700px;
+  }
+}
