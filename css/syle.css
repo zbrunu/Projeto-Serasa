@@ -1,0 +1,537 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #fffaf3;
+  color: #02483e;
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  width: 100%;
+}
+
+header {
+  background: #2b1719;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: relative;
+  z-index: 100;
+}
+
+header h2 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.hero {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.logo-overlay {
+  position: absolute;
+  top: 75%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+.logo-circle {
+  width: 332px;
+  height: 332px;
+}
+
+.intro {
+  background: #fff;
+  padding: 100px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.intro h1 {
+  color: #02483e;
+  font-size: 64px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.intro p {
+  color: #057c46;
+  font-size: 32px;
+  max-width: 1000px;
+}
+
+.botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.btn {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.denuncie {
+  background: #9bb61b;
+}
+.status {
+  background: #02483e;
+}
+
+.como {
+  background: linear-gradient(to bottom, #fff, #f8be00, #fff);
+  padding: 100px 0; /* alterado */
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.card-como {
+  background: #f8be00;
+  border-radius: 24px;
+  max-width: 762px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-como h2 {
+  color: #2b1719;
+  font-size: 64px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 3;
+}
+
+.card-como p {
+  font-size: 24px;
+  line-height: 1.7;
+  color: #2b1719;
+  position: relative;
+  z-index: 3;
+}
+
+/* CORREÇÃO PRINCIPAL AQUI */
+.como-imagens {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: space-between;
+  width: 100vw;
+  max-width: 1900px;
+  padding: 0 20px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.como-imagens img:not(.galho-esquerda):not(.galho-direita) {
+  width: 270px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  pointer-events: auto;
+}
+
+.imagem-esquerda,
+.imagem-direita {
+  position: absolute;
+  height: auto;
+}
+
+.imagem-esquerda {
+  left: 0;
+  top: -90px;
+}
+
+.imagem-direita {
+  right: 0;
+  top: -90px;
+}
+
+.galho-esquerda,
+.galho-direita {
+  position: absolute;
+  width: 300px;
+  height: auto;
+}
+
+.galho-esquerda {
+  top: -380px;
+  left: 0;
+}
+
+.galho-direita {
+  top: 180px;
+  right: 0;
+}
+
+.missao {
+  background-color: #daf79c;
+  padding: 50px;
+}
+
+.missao h2 {
+  color: #057c46;
+  font-size: 64px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.missao p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 32px;
+  color: #02483e;
+  text-align: center;
+}
+
+.denuncias {
+  padding: 10px 0; /* alterado */
+  background: linear-gradient(#fff, #7ea67e, #fff);
+}
+
+.denuncias h2 {
+  color: #2b1719;
+  font-size: 64px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto; /* centraliza */
+  overflow: hidden;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border: 2px solid #9bb61b;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card h3 {
+  color: #02483e;
+  margin-bottom: 5px;
+  font-size: 2rem;
+}
+
+.card p {
+  color: #000000;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.card button {
+  background: #057c46;
+  border: none;
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  align-self: flex-start;
+}
+
+.stats {
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto 40px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.stats p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #057c46;
+}
+
+.btn-ver-todas {
+  display: block;
+  margin: 0 auto 50px;
+  background: #057c46;
+  color: #fff;
+  border: none;
+  padding: 14px 50px;
+  font-size: 18px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.chamada {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.chamada h2 {
+  font-size: 38px;
+  color: #2b1719;
+}
+
+/* ================= RESPONSIVO ================= */
+
+@media (max-width: 480px) {
+  .hero {
+    height: 220px;
+  }
+
+  .logo-circle {
+    width: 120px;
+    height: 120px;
+  }
+
+  .intro {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 0;
+  }
+
+  .intro h1 {
+    font-size: 24px;
+  }
+
+  .intro p {
+    font-size: 14px;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .card-como h2 {
+    font-size: 24px;
+  }
+
+  .card-como p {
+    font-size: 14px;
+  }
+
+  .missao h2 {
+    font-size: 24px;
+  }
+
+  .missao p {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .denuncias h2 {
+    font-size: 26px;
+  }
+
+  .card img {
+    height: 150px;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .chamada h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 300px;
+  }
+
+  .logo-circle {
+    width: 160px;
+    height: 160px;
+  }
+
+  .intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro h1 {
+    font-size: 32px;
+  }
+
+  .intro p {
+    font-size: 18px;
+  }
+
+  .botoes {
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .como {
+    padding: 60px 0;
+  }
+
+  .card-como {
+    padding: 30px 20px;
+  }
+
+  .card-como h2 {
+    font-size: 32px;
+  }
+
+  .card-como p {
+    font-size: 16px;
+  }
+
+  .como-imagens {
+    position: static;
+    transform: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .imagem-esquerda,
+  .imagem-direita {
+    position: static;
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .galho-esquerda,
+  .galho-direita {
+    display: none;
+  }
+
+  .missao h2 {
+    font-size: 32px;
+  }
+
+  .missao p {
+    font-size: 16px;
+  }
+
+  .denuncias h2 {
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 768px) {
+  .intro h1 {
+    font-size: 42px;
+  }
+
+  .intro p {
+    font-size: 22px;
+  }
+
+  .card {
+    max-width: 500px;
+  }
+
+  .logo-circle {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .intro h1 {
+    font-size: 64px;
+  }
+
+  .intro p {
+    font-size: 32px;
+  }
+
+  .card {
+    width: 344px;
+  }
+
+  .logo-circle {
+    width: 332px;
+    height: 332px;
+  }
+}
