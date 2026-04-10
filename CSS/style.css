@@ -11,6 +11,17 @@ body {
   line-height: 1.6;
 }
 
+.container {
+  width: 100%;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  width: 100%;
+}
+
 header {
   background: #2b1719;
   color: #fff;
@@ -109,7 +120,7 @@ header h2 {
 
 .como {
   background: linear-gradient(to bottom, #fff, #f8be00, #fff);
-  padding: 100px 20px;
+  padding: 100px 0; /* alterado */
   position: relative;
   overflow: hidden;
   text-align: center;
@@ -145,6 +156,7 @@ header h2 {
   z-index: 3;
 }
 
+/* CORREÇÃO PRINCIPAL AQUI */
 .como-imagens {
   position: absolute;
   top: 50%;
@@ -153,7 +165,7 @@ header h2 {
   display: flex;
   justify-content: space-between;
   width: 100vw;
-  max-width: none;
+  max-width: 1900px;
   padding: 0 20px;
   pointer-events: none;
   z-index: 1;
@@ -166,6 +178,7 @@ header h2 {
   border-radius: 12px;
   pointer-events: auto;
 }
+
 .imagem-esquerda,
 .imagem-direita {
   position: absolute;
@@ -220,7 +233,7 @@ header h2 {
 }
 
 .denuncias {
-  padding: 10px 20px;
+  padding: 10px 0; /* alterado */
   background: linear-gradient(#fff, #7ea67e, #fff);
 }
 
@@ -228,6 +241,7 @@ header h2 {
   color: #2b1719;
   font-size: 64px;
   margin-bottom: 40px;
+  text-align: center;
 }
 
 .cards {
@@ -245,6 +259,7 @@ header h2 {
   border-radius: 12px;
   width: 100%;
   max-width: 320px;
+  margin: 0 auto; /* centraliza */
   overflow: hidden;
   box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease;
@@ -335,6 +350,8 @@ header h2 {
   color: #2b1719;
 }
 
+/* ================= RESPONSIVO ================= */
+
 @media (max-width: 480px) {
   .hero {
     height: 220px;
@@ -348,7 +365,7 @@ header h2 {
   .intro {
     flex-direction: column;
     text-align: center;
-    padding: 30px 15px;
+    padding: 30px 0;
   }
 
   .intro h1 {
@@ -383,22 +400,10 @@ header h2 {
 
   .denuncias h2 {
     font-size: 26px;
-    text-align: center;
-  }
-
-  .card {
-    flex-direction: column;
-    width: 100%;
-    height: auto;
   }
 
   .card img {
-    width: 100%;
-    height: auto;
-  }
-
-  .card-body {
-    width: 100%;
+    height: 150px;
   }
 
   .stats {
@@ -406,7 +411,6 @@ header h2 {
     gap: 10px;
     text-align: center;
   }
-
 
   .chamada h2 {
     font-size: 22px;
@@ -416,12 +420,6 @@ header h2 {
 @media (max-width: 768px) {
   .hero {
     height: 300px;
-  }
-
-  .card img {
-    width: 100%;
-    height: 140px;
-    object-fit: cover;
   }
 
   .logo-circle {
@@ -452,7 +450,7 @@ header h2 {
   }
 
   .como {
-    padding: 60px 20px;
+    padding: 60px 0;
   }
 
   .card-como {
@@ -473,7 +471,6 @@ header h2 {
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    width: 100%;
   }
 
   .imagem-esquerda,
@@ -498,7 +495,6 @@ header h2 {
 
   .denuncias h2 {
     font-size: 32px;
-    text-align: center;
   }
 }
 
