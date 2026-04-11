@@ -1,4 +1,3 @@
-// 🔹 DADOS (simulando backend)
 const denuncias = [
   {
     titulo: "Queimada ilegal",
@@ -82,14 +81,12 @@ const denuncias = [
   }
 ];
 
-// 🔹 CONFIG
 const lista = document.getElementById("lista");
 const paginacao = document.getElementById("paginacao");
 
 const porPagina = 6;
 let paginaAtual = 1;
 
-// 🔹 RENDERIZAR CARDS
 function renderizarCards() {
   const inicio = (paginaAtual - 1) * porPagina;
   const fim = inicio + porPagina;
@@ -117,13 +114,11 @@ function renderizarCards() {
   });
 }
 
-// 🔢 RENDERIZAR PAGINAÇÃO
 function renderizarPaginacao() {
   const totalPaginas = Math.ceil(denuncias.length / porPagina);
 
   paginacao.innerHTML = "";
 
-  // 🔙 BOTÃO ANTERIOR
   const btnAnterior = document.createElement("button");
   btnAnterior.innerText = "Anterior";
   btnAnterior.disabled = paginaAtual === 1;
@@ -135,7 +130,6 @@ function renderizarPaginacao() {
 
   paginacao.appendChild(btnAnterior);
 
-  // 🔢 NÚMEROS DAS PÁGINAS
   for (let i = 1; i <= totalPaginas; i++) {
     const btn = document.createElement("button");
     btn.innerText = i;
@@ -154,7 +148,6 @@ function renderizarPaginacao() {
     paginacao.appendChild(btn);
   }
 
-  // 🔜 BOTÃO PRÓXIMO
   const btnProximo = document.createElement("button");
   btnProximo.innerText = "Próximo";
   btnProximo.disabled = paginaAtual === totalPaginas;
@@ -167,11 +160,17 @@ function renderizarPaginacao() {
   paginacao.appendChild(btnProximo);
 }
 
-// 🔄 ATUALIZA TUDO
+const contador = document.getElementById("contador");
+
+function atualizarContador() {
+  const total = denuncias.length;
+  contador.innerText = `${total} denúncias encontradas`;
+}
+
 function atualizar() {
   renderizarCards();
   renderizarPaginacao();
+  atualizarContador();
 }
 
-// 🚀 INICIAR
 atualizar();
