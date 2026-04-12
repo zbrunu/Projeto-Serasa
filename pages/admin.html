@@ -1,119 +1,127 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <title>Painel Administrador</title>
-  <link rel="stylesheet" href="../css/admin.css">
-</head>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Painel Administrador</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/admin.css" />
+  </head>
 
-<body>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div>
+          <div class="logo"><img src="../img/LOGO.svg" alt="logo"> Painel <span>Administrador</span></div>
 
-<div class="layout">
+          <nav>
+            <ul>
+              <li class="ativo">
+                <span class="icone"><i class="fa-solid fa-house"></i></span>
+                <span>Tela Inicial</span>
+              </li>
 
-  <aside class="sidebar">
-    <div class="logo">
-      🌱 Painel <span>Administrador</span>
+              <li>
+                <span class="icone"><i class="fa-solid fa-triangle-exclamation"></i></span>
+                <span>Denúncias</span>
+              </li>
+
+              <li>
+                <span class="icone"><i class="fa-solid fa-arrow-trend-down"></i></span>
+                <span>Gráficos</span>
+              </li>
+
+              <li>
+                <span class="icone"><i class="fa-regular fa-user"></i></span>
+                <span>Usuários</span>
+              </li>
+              <li>
+                <span class="icone"><i class="fa-solid fa-backward"></i></span>
+                <a href="../index.html"><span>Voltar (index)</span></a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+
+      <main class="conteudo">
+        <section class="resumo">
+          <div class="box">
+            <p>Denúncias Pendentes</p>
+            <span class="numero amarelo">12</span>
+          </div>
+
+          <div class="box">
+            <p>Em Análise</p>
+            <span class="numero azul">5</span>
+          </div>
+
+          <div class="box">
+            <p>Resolvidas</p>
+            <span class="numero verde">34</span>
+          </div>
+
+          <div class="box">
+            <p>Inválidas</p>
+            <span class="numero vermelho">8</span>
+          </div>
+        </section>
+
+        <section class="busca">
+          <input type="text" placeholder="Buscar denúncia..." />
+          <button>Filtrar</button>
+        </section>
+
+        <section class="denuncias">
+          <h2>Denúncias Recentes</h2>
+
+          <div class="cards">
+            <div class="card">
+              <h3>Maus-Tratos a Animais</h3>
+              <img src="../img/mausTratosAnimais.jpg" />
+              <p>Mooca, SP - 13/03/2026</p>
+              <span class="tag amarelo">Pendente</span>
+              <button class="secundario">Ver detalhes</button>
+              <button class="principal">Enviar para Polícia Ambiental</button>
+            </div>
+
+            <div class="card">
+              <h3>Destruição de área verde</h3>
+              <img src="../img/desmatamento.webp" />
+              <p>Itaquera, SP - 20/08/2026</p>
+              <span class="tag azul">Em Análise</span>
+              <button class="secundario">Ver detalhes</button>
+              <button class="principal">Enviar para Prefeitura</button>
+            </div>
+
+            <div class="card">
+              <h3>Poluição de Rio</h3>
+              <img src="../img/poluicao.jpg" />
+              <p>Penha, SP - 28/03/2026</p>
+              <span class="tag verde">Resolvida</span>
+              <p class="enviado">✔ Enviado à Prefeitura</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="inferior">
+          <div class="grafico">
+            <h3>Tipos de Crimes</h3>
+
+            <div class="grafico-container">
+              <div class="grafico-donut"></div>
+
+              <div class="legenda">
+                <div class="item"><span class="cor fauna"></span> Fauna</div>
+                <div class="item"><span class="cor flora"></span> Flora</div>
+                <div class="item">
+                  <span class="cor poluicao"></span> Poluição
+                </div>
+                <div class="item"><span class="cor urbano"></span> Urbano</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
     </div>
-
-    <nav>
-      <ul>
-        <li class="ativo">🏠 Tela Inicial</li>
-        <li>⚠️ Denúncias</li>
-        <li>📊 Gráficos</li>
-        <li>👤 Usuários</li>
-      </ul>
-    </nav>
-
-    <div class="sair">Sair</div>
-  </aside>
-
-  <main class="conteudo">
-
-    <header class="topo">
-      <div class="usuario">
-        <div class="avatar"></div>
-        <span>Sair ▼</span>
-      </div>
-    </header>
-
-    <section class="resumo">
-      <div class="box">
-        <p>Denúncias Pendentes</p>
-        <span class="numero amarelo">12</span>
-      </div>
-
-      <div class="box">
-        <p>Em Análise</p>
-        <span class="numero azul">5</span>
-      </div>
-
-      <div class="box">
-        <p>Resolvidas</p>
-        <span class="numero verde">34</span>
-      </div>
-
-      <div class="box">
-        <p>Inválidas</p>
-        <span class="numero vermelho">8</span>
-      </div>
-    </section>
-
-    <section class="busca">
-      <input type="text" placeholder="Buscar denúncia...">
-      <button>Filtrar</button>
-    </section>
-
-    <section class="denuncias">
-      <h2>Denúncias Recentes</h2>
-
-      <div class="cards">
-
-        <div class="card">
-          <h3>Maus-Tratos a Animais</h3>
-          <img src="https://placehold.co/300x150">
-          <p>Mooca, SP - 13/03/2026</p>
-          <span class="tag amarelo">Pendente</span>
-          <button class="secundario">Ver detalhes</button>
-          <button class="principal">Enviar para Polícia Ambiental</button>
-        </div>
-
-        <div class="card">
-          <h3>Destruição de área verde</h3>
-          <img src="https://placehold.co/300x150">
-          <p>Itaquera, SP - 20/08/2026</p>
-          <span class="tag azul">Em Análise</span>
-          <button class="secundario">Ver detalhes</button>
-          <button class="principal">Enviar para Prefeitura</button>
-        </div>
-
-        <div class="card">
-          <h3>Poluição de Rio</h3>
-          <img src="https://placehold.co/300x150">
-          <p>Penha, SP - 28/03/2026</p>
-          <span class="tag verde">Resolvida</span>
-          <p class="enviado">✔ Enviado à Prefeitura</p>
-        </div>
-
-      </div>
-    </section>
-
-    <section class="inferior">
-
-      <div class="grafico">
-        <h3>Tipos de Crimes</h3>
-        <div class="grafico-fake"></div>
-      </div>
-
-      <div class="mapa">
-        <h3>Mapa de Ocorrências</h3>
-        <div class="mapa-fake"></div>
-      </div>
-
-    </section>
-
-  </main>
-
-</div>
-
-</body>
+  </body>
 </html>
