@@ -37,9 +37,38 @@ class MobileNavbar {
     });
   }
 
+  mostrarAdmin() {
+    const usuario = localStorage.getItem("usuario");
+    const adminLink = document.getElementById("admin-link");
+
+    if (usuario === "admin" && adminLink) {
+      adminLink.style.display = "block";
+    }
+  }
+
+  controlarLogin() {
+    const usuario = localStorage.getItem("usuario");
+    const btnLogin = document.getElementById("btn-login");
+
+    if (!btnLogin) return;
+
+    if (usuario) {
+      btnLogin.textContent = "Sair";
+      btnLogin.href = "#";
+
+      btnLogin.addEventListener("click", (e) => {
+        e.preventDefault();
+        localStorage.removeItem("usuario");
+        window.location.href = "../../index.html";
+      });
+    }
+  }
+
   init() {
     if (this.mobileMenu) {
       this.addClickEvents();
+      this.mostrarAdmin();
+      this.controlarLogin();
     }
   }
 }

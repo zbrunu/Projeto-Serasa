@@ -488,6 +488,10 @@ header h2 {
     max-width: 250px;
   }
 
+  .imagem-direita{
+    margin-right: 25px;
+  }
+
   .galho-esquerda,
   .galho-direita {
     display: none;

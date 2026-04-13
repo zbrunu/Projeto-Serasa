@@ -52,7 +52,7 @@ const denuncias = [
     descricao: "Cabos elétricos soltos próximos à calçada.",
     local: "São Paulo - SP, Pinheiros",
     data: "12/03/2026",
-    imagem: "../img/fundoLogin.jpg",
+    imagem: "../img/fiacaoExposta.jpg",
     status: "Aberta",
   },
   {
@@ -60,7 +60,7 @@ const denuncias = [
     descricao: "Rua completamente alagada após chuva forte.",
     local: "São Paulo - SP, Vila Mariana",
     data: "10/03/2026",
-    imagem: "../img/fundoCadastro.png",
+    imagem: "../img/enchente.jpg",
     status: "Aberta",
   },
   {
@@ -68,7 +68,7 @@ const denuncias = [
     descricao: "Cães abandonados sem alimentação.",
     local: "São Paulo - SP, Lapa",
     data: "08/03/2026",
-    imagem: "../img/fundoLogin.jpg",
+    imagem: "../img/animalAbandonado.jpeg",
     status: "Aberta",
   },
   {
@@ -76,7 +76,7 @@ const denuncias = [
     descricao: "Obra sem autorização em área pública.",
     local: "São Paulo - SP, Butantã",
     data: "05/03/2026",
-    imagem: "../img/fundoCadastro.png",
+    imagem: "../img/construcaoIrregular.jpg",
     status: "Aberta",
   },
 ];
