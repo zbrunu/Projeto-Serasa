@@ -5,7 +5,7 @@ const denuncias = [
     local: "São Paulo - SP, Capão Redondo",
     data: "02/04/2026",
     imagem: "../img/fundoLogin.jpg",
-    status: "Aberta"
+    status: "Aberta",
   },
   {
     titulo: "Descarte irregular",
@@ -13,7 +13,7 @@ const denuncias = [
     local: "São Paulo - SP, Itaquera",
     data: "28/03/2026",
     imagem: "../img/fundoCadastro.png",
-    status: "Aberta"
+    status: "Aberta",
   },
   {
     titulo: "Poluição sonora",
@@ -21,7 +21,7 @@ const denuncias = [
     local: "São Paulo - SP, Mooca",
     data: "25/03/2026",
     imagem: "../img/fundoLogin.jpg",
-    status: "Aberta"
+    status: "Aberta",
   },
   {
     titulo: "Esgoto a céu aberto",
@@ -29,7 +29,7 @@ const denuncias = [
     local: "São Paulo - SP, Grajaú",
     data: "20/03/2026",
     imagem: "../img/fundoCadastro.png",
-    status: "Aberta"
+    status: "Aberta",
   },
   {
     titulo: "Árvore caída",
@@ -37,7 +37,7 @@ const denuncias = [
     local: "São Paulo - SP, Santana",
     data: "18/03/2026",
     imagem: "../img/fundoLogin.jpg",
-    status: "Aberta"
+    status: "Aberta",
   },
   {
     titulo: "Buraco na via",
@@ -45,7 +45,7 @@ const denuncias = [
     local: "São Paulo - SP, Tatuapé",
     data: "15/03/2026",
     imagem: "../img/fundoCadastro.png",
-    status: "Aberta"
+    status: "Aberta",
   },
   {
     titulo: "Fiação exposta",
@@ -53,7 +53,7 @@ const denuncias = [
     local: "São Paulo - SP, Pinheiros",
     data: "12/03/2026",
     imagem: "../img/fundoLogin.jpg",
-    status: "Aberta"
+    status: "Aberta",
   },
   {
     titulo: "Enchente",
@@ -61,7 +61,7 @@ const denuncias = [
     local: "São Paulo - SP, Vila Mariana",
     data: "10/03/2026",
     imagem: "../img/fundoCadastro.png",
-    status: "Aberta"
+    status: "Aberta",
   },
   {
     titulo: "Animais abandonados",
@@ -69,7 +69,7 @@ const denuncias = [
     local: "São Paulo - SP, Lapa",
     data: "08/03/2026",
     imagem: "../img/fundoLogin.jpg",
-    status: "Aberta"
+    status: "Aberta",
   },
   {
     titulo: "Construção irregular",
@@ -77,12 +77,13 @@ const denuncias = [
     local: "São Paulo - SP, Butantã",
     data: "05/03/2026",
     imagem: "../img/fundoCadastro.png",
-    status: "Aberta"
-  }
+    status: "Aberta",
+  },
 ];
 
 const lista = document.getElementById("lista");
 const paginacao = document.getElementById("paginacao");
+const contador = document.getElementById("contador");
 
 const porPagina = 6;
 let paginaAtual = 1;
@@ -95,7 +96,7 @@ function renderizarCards() {
 
   lista.innerHTML = "";
 
-  dados.forEach(d => {
+  dados.forEach((d, index) => {
     lista.innerHTML += `
       <article class="card">
         <img src="${d.imagem}" />
@@ -107,10 +108,15 @@ function renderizarCards() {
           <p>${d.descricao}</p>
           <small>📍 ${d.local}</small><br/>
           <small>📅 ${d.data}</small>
-          <button>Ver Detalhes</button>
+          <button class="btn-detalhes" data-index="${index}">Ver Detalhes</button>
         </div>
       </article>
     `;
+  });
+
+  document.querySelectorAll(".btn-detalhes").forEach((btn) => {
+    btn.addEventListener("click", () => {
+window.location.href = "denunciaDetalhada.html";    });
   });
 }
 
@@ -159,8 +165,6 @@ function renderizarPaginacao() {
 
   paginacao.appendChild(btnProximo);
 }
-
-const contador = document.getElementById("contador");
 
 function atualizarContador() {
   const total = denuncias.length;
