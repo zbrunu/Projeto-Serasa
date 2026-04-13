@@ -113,34 +113,9 @@ eco-alert/
    - **Senha**: `admin`
 2. Acesse o painel para gerenciar denúncias e usuários
 
-## 🎨 Design e Responsividade
 
-- Interface amigável e intuitiva
-- Totalmente responsiva para dispositivos móveis
-- Menu móvel com toggle facilitado
-- Imagens otimizadas (AVIF, SVG)
-- Tema verde/ecológico condizente com a proposta
-
-## 🔐 Segurança
-
-- Sistema de login simples para usuários
-- Formulários com validação do lado do cliente
 - Dados de denúncias protegidos no painel admin
 - Separação clara entre acesso de usuários e administradores
-
-## 📝 Próximos Passos (Sugestões)
-
-- [ ] Implementar backend com banco de dados
-- [ ] Validação mais robusta de formulários
-- [ ] Sistema de autenticação com hash de senhas
-- [ ] Email de confirmação de denúncias
-- [ ] Sistema de categorização de denúncias
-- [ ] Geolocalização automática
-- [ ] Upload de imagens/documentos
-- [ ] Dashboard de estatísticas de denúncias
-- [ ] Integração com órgãos ambientais
-
-## 👨‍💻 Desenvolvimento
 
 ### Modificar Componentes
 
@@ -158,24 +133,6 @@ Os componentes (Nav e Footer) são carregados dinamicamente via JavaScript e pod
 ### Estilos Globais
 
 Modifique `css/style.css` para alterar o tema geral da plataforma.
-
-## 📱 Compatibilidade
-
-- ✅ Chrome, Firefox, Safari, Edge (últimas versões)
-- ✅ Smartphones e tablets (iOS e Android)
-- ✅ Resoluções a partir de 320px (mobile)
-
-## 📄 Licença
-
-Este projeto é de código aberto e pode ser utilizado livremente para fins ambientais e de interesse público.
-
-## 🤝 Contribuintes
-
-Projeto desenvolvido com enfoque em proteção ambiental e cidadania.
-
-## 📞 Contato e Suporte
-
-Para mais informações sobre como denunciar crimes ambientais, consulte a página "Canais de Contato" na plataforma.
 
 ---
 
