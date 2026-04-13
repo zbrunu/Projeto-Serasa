@@ -4,48 +4,48 @@ const denuncias = [
     descricao: "Fogo iniciado em terreno baldio próximo a residências.",
     local: "São Paulo - SP, Capão Redondo",
     data: "02/04/2026",
-    imagem: "../img/fundoLogin.jpg",
-    status: "Aberta",
+    imagem: "../img/queimadaIlegal.webp",
+    status: "Aberta"
   },
   {
     titulo: "Descarte irregular",
     descricao: "Grande quantidade de lixo descartada em área verde.",
     local: "São Paulo - SP, Itaquera",
     data: "28/03/2026",
-    imagem: "../img/fundoCadastro.png",
-    status: "Aberta",
+    imagem: "../img/descarte-irregular.avif",
+    status: "Aberta"
   },
   {
     titulo: "Poluição sonora",
     descricao: "Som alto durante toda a madrugada.",
     local: "São Paulo - SP, Mooca",
     data: "25/03/2026",
-    imagem: "../img/fundoLogin.jpg",
-    status: "Aberta",
+    imagem: "../img/poluicaoSonora.jpeg",
+    status: "Aberta"
   },
   {
     titulo: "Esgoto a céu aberto",
     descricao: "Vazamento constante de esgoto na rua.",
     local: "São Paulo - SP, Grajaú",
     data: "20/03/2026",
-    imagem: "../img/fundoCadastro.png",
-    status: "Aberta",
+    imagem: "../img/aguaescura.png",
+    status: "Aberta"
   },
   {
     titulo: "Árvore caída",
     descricao: "Árvore bloqueando parcialmente a via.",
     local: "São Paulo - SP, Santana",
     data: "18/03/2026",
-    imagem: "../img/fundoLogin.jpg",
-    status: "Aberta",
+    imagem: "../img/arvore-caida.jpg",
+    status: "Aberta"
   },
   {
     titulo: "Buraco na via",
     descricao: "Buraco grande causando risco a motoristas.",
     local: "São Paulo - SP, Tatuapé",
     data: "15/03/2026",
-    imagem: "../img/fundoCadastro.png",
-    status: "Aberta",
+    imagem: "../img/buraco-via.png",
+    status: "Aberta"
   },
   {
     titulo: "Fiação exposta",
